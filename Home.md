@@ -22,3 +22,10 @@ Na classe _Serial_ foram definidas leituras da porta serial, que transforma as e
 
 As portas seriais foram definidas na classe _serial_. Nesta classe esta declarada uma porta referente a cada sistema operacional, mas a mesma deve ser analisada antes de executar o código.
 
+**Interface**
+
+A interface foi definida na pasta _prj.morcego.interfaces_. Na interface foram adicionados os campos para controlar o robô, para as futuras implementações. Na mesma pasta, pode-se encontrar o _Painel_ utilizado para o desenho do ambiente.
+
+**Conclusão**
+
+Durante o projeto chegamos a conclusão que o sensor ultrassônico possui uma baixa precisão para esta tarefa. Pois durante os experimentos, quando submetemos o protótipo a leitura de ambientes quadrados, os desenhos não eram correspondentes ao ambiente.
