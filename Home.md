@@ -18,7 +18,7 @@ Os pontos foram definidos em uma classe chamada _Pontos_, que transforma as leit
 
 **Leitura de Dados**
 
-Na classe _Serial_ foram definidas leituras da porta serial, que transforma as entradas em _Pontos_ (ângulo e distância). Os códigos utilizados pelo _Arduino_ estão localizados na pasta _prj.morcego.arduino_.
+Na classe _Serial_ foram definidas leituras da porta serial, que transforma as entradas em _Pontos_ (ângulo e distância). Os códigos utilizados pelo _Arduino_ estão localizados na pasta _prj.morcego.arduino.liga_ler_.
 
 As portas seriais foram definidas na classe _serial_. Nesta classe esta declarada uma porta referente a cada sistema operacional, mas a mesma deve ser analisada antes de executar o código.
 
