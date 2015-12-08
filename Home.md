@@ -15,3 +15,8 @@ O projeto utiliza um sensor ultrassônico para identificar as distancias entre o
 Para desenhar o ambiente foi utilizada a biblioteca JAVA 2D. Na classe _Painel_ foram definidos os parâmetros para desenhar. A imagem é gerada através da captação das distancias e traçado da um polígono ligando todos os pontos.
 
 Os pontos foram definidos em uma classe chamada _Pontos_, que transforma as leitora dos ângulos e distâncias em coordenadas _x_ e _y_.
+
+**Leitura de Dados**
+
+Na classe _Serial_ foram definidas leituras da porta serial, que transforma as entradas em _Pontos_ (ângulo e distância). Os códigos utilizados pelo _Arduino_ estão localizados na pasta _prj.morcego.arduino_.
+
