@@ -10,3 +10,8 @@ A ideia principal proposta em sala, foi de um maneira de criar uma planta baixa 
 
 O projeto utiliza um sensor ultrassônico para identificar as distancias entre o robô e os obstáculos. O mesmo faz o reconhecimento em 180°. Sendo que as distancias foram lidas a cada 10°, totalizando 18 distancias.
 
+**Desenho do Ambiente**
+
+Para desenhar o ambiente foi utilizada a biblioteca JAVA 2D. Na classe _Painel_ foram definidos os parâmetros para desenhar. A imagem é gerada através da captação das distancias e traçado da um polígono ligando todos os pontos.
+
+Os pontos foram definidos em uma classe chamada _Pontos_, que transforma as leitora dos ângulos e distâncias em coordenadas _x_ e _y_.
